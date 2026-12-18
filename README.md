@@ -2,15 +2,11 @@
 
 # 安可click v1.0
 
-
+[**下载 Windows 64 位版（ZIP）**](https://github.com/kakey-zyy/-click-v1.0/releases/download/v1.0/EncoreClick-v1.0-Windows-x64.zip)　·　[版本说明](https://github.com/kakey-zyy/-click-v1.0/releases/tag/v1.0)　·　[常见问题](#常见问题)
 
 [屏幕投射](#屏幕投射)　·　[连点器](#连点器)　·　[键鼠同步](#键鼠同步)　·　[宏](#宏)　·　[工作流](#工作流)
 
 </div>
-
-![把同一窗口的「已完成」和「等待中」分别投射到桌面](docs/screenshots/projection.png)
-
-只想看另一个窗口里的两处数字？把它们分别框出来，拖到桌面上你想看的位置。画面会保持置顶，鼠标仍能点到下方的窗口。
 
 ## 下载后怎么打开
 
@@ -25,8 +21,10 @@
 
 **第一次用，可以先试着把一个窗口里的两块内容放到桌面上。** 整个过程只需要鼠标，不会向来源窗口发送点击。
 **重复点击交给连点器，多个窗口一起操作，重要画面随时看。**
+![把同一窗口的「已完成」和「等待中」分别投射到桌面](docs/screenshots/projection.png)
 
-[**下载 Windows 64 位版（ZIP）**](https://github.com/kakey-zyy/-click-v1.0/releases/download/v1.0/EncoreClick-v1.0-Windows-x64.zip)　·　[版本说明](https://github.com/kakey-zyy/-click-v1.0/releases/tag/v1.0)　·　[常见问题](#常见问题)
+只想看另一个窗口里的两处数字？把它们分别框出来，拖到桌面上你想看的位置。画面会保持置顶，鼠标仍能点到下方的窗口。
+
 1. 打开想看的窗口，进入「屏幕投射」。在顶部选择窗口，点「添加捕获」。
 2. 在**右侧**预览里拖动鼠标，框选第一块内容。想看整个画面，可以选择「仅客户区」去掉标准标题栏，或选择「整个窗口」保留标题栏。
 3. 在**左下角**找到刚才的捕获，点击双页图标复制。选中副本，在右侧重新框选第二块内容。
