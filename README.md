@@ -2,9 +2,7 @@
 
 # 安可click v1.0
 
-**重复点击交给连点器，多个窗口一起操作，重要画面随时看。**
 
-[**下载 Windows 64 位版（ZIP）**](https://github.com/kakey-zyy/-click-v1.0/releases/download/v1.0/EncoreClick-v1.0-Windows-x64.zip)　·　[版本说明](https://github.com/kakey-zyy/-click-v1.0/releases/tag/v1.0)　·　[常见问题](#常见问题)
 
 [屏幕投射](#屏幕投射)　·　[连点器](#连点器)　·　[键鼠同步](#键鼠同步)　·　[宏](#宏)　·　[工作流](#工作流)
 
@@ -26,7 +24,9 @@
 ## 屏幕投射
 
 **第一次用，可以先试着把一个窗口里的两块内容放到桌面上。** 整个过程只需要鼠标，不会向来源窗口发送点击。
+**重复点击交给连点器，多个窗口一起操作，重要画面随时看。**
 
+[**下载 Windows 64 位版（ZIP）**](https://github.com/kakey-zyy/-click-v1.0/releases/download/v1.0/EncoreClick-v1.0-Windows-x64.zip)　·　[版本说明](https://github.com/kakey-zyy/-click-v1.0/releases/tag/v1.0)　·　[常见问题](#常见问题)
 1. 打开想看的窗口，进入「屏幕投射」。在顶部选择窗口，点「添加捕获」。
 2. 在**右侧**预览里拖动鼠标，框选第一块内容。想看整个画面，可以选择「仅客户区」去掉标准标题栏，或选择「整个窗口」保留标题栏。
 3. 在**左下角**找到刚才的捕获，点击双页图标复制。选中副本，在右侧重新框选第二块内容。
