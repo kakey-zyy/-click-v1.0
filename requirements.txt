@@ -1,0 +1,11 @@
+PySide6>=6.6,<7
+opencv-python>=4.9
+numpy>=1.26
+mss>=9.0
+winrt-Windows.Media.Ocr; sys_platform == "win32"
+winrt-Windows.Globalization; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging; sys_platform == "win32"
+winrt-Windows.Storage.Streams; sys_platform == "win32"
+winrt-Windows.Foundation; sys_platform == "win32"
+winrt-Windows.Foundation.Collections; sys_platform == "win32"
+windows-capture==2.0.1

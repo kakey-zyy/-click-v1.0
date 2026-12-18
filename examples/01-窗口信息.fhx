@@ -1,0 +1,6 @@
+log "窗口 $window_index / $window_count"
+if $width >= 1000 {
+    log "宽窗口 $width x $height"
+} else {
+    log "小窗口 $width x $height"
+}

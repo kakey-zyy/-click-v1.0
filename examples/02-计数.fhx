@@ -1,0 +1,6 @@
+set $i = 0
+loop 3 {
+    set $i = $i + 1
+    log "第 $i 次"
+    wait 250
+}

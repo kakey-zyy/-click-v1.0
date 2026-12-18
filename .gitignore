@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+data/
+.env*
+*.exe
+*.zip
+.ruff_cache/
+.pytest_cache/
+*.log
+
+# Local distribution files
+/LCA-Reader-LICENSE.txt
+/SHA256.txt
+/windows-capture-LICENSE.txt
+/使用说明.txt
+/冬日茶会.png
+/屏幕投射说明.txt
+/工作流预览.png
+/星河.png
+/月夜书房.png
+/紫藤琴音.png
